@@ -6,3 +6,5 @@
 ![goto-developer-settings](https://user-images.githubusercontent.com/4580975/194856352-e492981d-1fda-4316-ac90-a19aa3624c3a.gif)
 ![go-to-settings](https://user-images.githubusercontent.com/4580975/194856355-7d4bba7e-86a0-4035-99a6-165dc76367e9.gif)
 ![select-permissions](https://user-images.githubusercontent.com/4580975/194856465-13fa5ad3-c0e0-4b75-983f-107229b989ba.gif)
+![runner-in-githubui](https://user-images.githubusercontent.com/4580975/194861516-38cce929-31ec-48de-8007-10e02080fd44.png)
+![runner-runs-in-docker](https://user-images.githubusercontent.com/4580975/194861525-88719515-33ac-4903-b6e2-dee89564ad7f.png)
